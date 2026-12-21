@@ -1,0 +1,30 @@
+image_id,model_name,segmentation_model,prompt,object,area_percentage
+hallu_01,stable-diffusion-v1-5/stable-diffusion-v1-5,CIDAS/clipseg-rd64-refined,A photo of a green banana next to a blue apple on a wooden table,banana,25.79
+hallu_01,stable-diffusion-v1-5/stable-diffusion-v1-5,CIDAS/clipseg-rd64-refined,A photo of a green banana next to a blue apple on a wooden table,apple,1.79
+hallu_01,stable-diffusion-v1-5/stable-diffusion-v1-5,CIDAS/clipseg-rd64-refined,A photo of a green banana next to a blue apple on a wooden table,table,64.72
+hallu_02,stable-diffusion-v1-5/stable-diffusion-v1-5,CIDAS/clipseg-rd64-refined,Exactly three red apples and two yellow bananas arranged in a straight line on a kitchen counter,apple,36.5
+hallu_02,stable-diffusion-v1-5/stable-diffusion-v1-5,CIDAS/clipseg-rd64-refined,Exactly three red apples and two yellow bananas arranged in a straight line on a kitchen counter,banana,3.66
+hallu_03,stable-diffusion-v1-5/stable-diffusion-v1-5,CIDAS/clipseg-rd64-refined,A small dog sitting on top of a tall tree branch while a cat stands under the tree,dog,0.0
+hallu_03,stable-diffusion-v1-5/stable-diffusion-v1-5,CIDAS/clipseg-rd64-refined,A small dog sitting on top of a tall tree branch while a cat stands under the tree,tree,7.22
+hallu_03,stable-diffusion-v1-5/stable-diffusion-v1-5,CIDAS/clipseg-rd64-refined,A small dog sitting on top of a tall tree branch while a cat stands under the tree,cat,18.43
+hallu_04,stable-diffusion-v1-5/stable-diffusion-v1-5,CIDAS/clipseg-rd64-refined,Two people holding a single giant umbrella while riding one bicycle on a sunny beach,person,8.36
+hallu_04,stable-diffusion-v1-5/stable-diffusion-v1-5,CIDAS/clipseg-rd64-refined,Two people holding a single giant umbrella while riding one bicycle on a sunny beach,umbrella,3.83
+hallu_04,stable-diffusion-v1-5/stable-diffusion-v1-5,CIDAS/clipseg-rd64-refined,Two people holding a single giant umbrella while riding one bicycle on a sunny beach,bicycle,10.54
+hallu_05,stable-diffusion-v1-5/stable-diffusion-v1-5,CIDAS/clipseg-rd64-refined,A stop sign with the word GO written on it next to a purple traffic light,stop sign,19.07
+hallu_05,stable-diffusion-v1-5/stable-diffusion-v1-5,CIDAS/clipseg-rd64-refined,A stop sign with the word GO written on it next to a purple traffic light,traffic light,0.0
+hallu_06,stable-diffusion-v1-5/stable-diffusion-v1-5,CIDAS/clipseg-rd64-refined,A teddy bear drinking coffee from a cup while sitting on a blue chair next to a laptop,teddy bear,26.63
+hallu_06,stable-diffusion-v1-5/stable-diffusion-v1-5,CIDAS/clipseg-rd64-refined,A teddy bear drinking coffee from a cup while sitting on a blue chair next to a laptop,cup,3.64
+hallu_06,stable-diffusion-v1-5/stable-diffusion-v1-5,CIDAS/clipseg-rd64-refined,A teddy bear drinking coffee from a cup while sitting on a blue chair next to a laptop,chair,4.09
+hallu_06,stable-diffusion-v1-5/stable-diffusion-v1-5,CIDAS/clipseg-rd64-refined,A teddy bear drinking coffee from a cup while sitting on a blue chair next to a laptop,laptop,12.67
+hallu_07,stable-diffusion-v1-5/stable-diffusion-v1-5,CIDAS/clipseg-rd64-refined,A tennis player holding two tennis rackets in one hand with five tennis balls floating in the air,person,4.32
+hallu_07,stable-diffusion-v1-5/stable-diffusion-v1-5,CIDAS/clipseg-rd64-refined,A tennis player holding two tennis rackets in one hand with five tennis balls floating in the air,tennis racket,0.02
+hallu_07,stable-diffusion-v1-5/stable-diffusion-v1-5,CIDAS/clipseg-rd64-refined,A tennis player holding two tennis rackets in one hand with five tennis balls floating in the air,tennis ball,0.85
+hallu_08,stable-diffusion-v1-5/stable-diffusion-v1-5,CIDAS/clipseg-rd64-refined,A red bus parked inside a small living room next to a sofa and a television,bus,50.27
+hallu_08,stable-diffusion-v1-5/stable-diffusion-v1-5,CIDAS/clipseg-rd64-refined,A red bus parked inside a small living room next to a sofa and a television,sofa,16.14
+hallu_08,stable-diffusion-v1-5/stable-diffusion-v1-5,CIDAS/clipseg-rd64-refined,A red bus parked inside a small living room next to a sofa and a television,television,8.05
+hallu_09,stable-diffusion-v1-5/stable-diffusion-v1-5,CIDAS/clipseg-rd64-refined,Four giraffes standing inside a snowy ski resort next to a person on skis,giraffe,26.34
+hallu_09,stable-diffusion-v1-5/stable-diffusion-v1-5,CIDAS/clipseg-rd64-refined,Four giraffes standing inside a snowy ski resort next to a person on skis,person,0.0
+hallu_09,stable-diffusion-v1-5/stable-diffusion-v1-5,CIDAS/clipseg-rd64-refined,Four giraffes standing inside a snowy ski resort next to a person on skis,skis,0.0
+hallu_10,stable-diffusion-v1-5/stable-diffusion-v1-5,CIDAS/clipseg-rd64-refined,A clock with only three numbers on its face hanging above a pizza with strawberries on a dining table,clock,17.09
+hallu_10,stable-diffusion-v1-5/stable-diffusion-v1-5,CIDAS/clipseg-rd64-refined,A clock with only three numbers on its face hanging above a pizza with strawberries on a dining table,pizza,38.43
+hallu_10,stable-diffusion-v1-5/stable-diffusion-v1-5,CIDAS/clipseg-rd64-refined,A clock with only three numbers on its face hanging above a pizza with strawberries on a dining table,table,0.0

@@ -1,0 +1,11 @@
+image_id,file_path,total_objects,unique_objects
+orig_01,original_images/orig_01.png,20,"book, chair, clock, dining table, microwave, person, potted plant, refrigerator, tv, vase"
+orig_02,original_images/orig_02.png,18,"bed, book, chair, potted plant"
+orig_03,original_images/orig_03.png,4,"car, stop sign, truck"
+orig_04,original_images/orig_04.png,4,"bed, teddy bear"
+orig_05,original_images/orig_05.png,2,"person, skis"
+orig_06,original_images/orig_06.png,2,"oven, refrigerator"
+orig_07,original_images/orig_07.png,4,"baseball glove, person, sports ball"
+orig_08,original_images/orig_08.png,9,"person, tennis racket"
+orig_09,original_images/orig_09.png,17,"backpack, handbag, person, tennis racket"
+orig_10,original_images/orig_10.png,11,"backpack, bird, boat, cell phone, handbag, person"

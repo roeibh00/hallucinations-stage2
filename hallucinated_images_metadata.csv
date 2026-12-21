@@ -1,0 +1,11 @@
+image_id,file_path,model_name,prompt,seed,num_inference_steps,guidance_scale,objects_to_segment
+hallu_01,hallucinated_images/hallu_01.png,stable-diffusion-v1-5/stable-diffusion-v1-5,A photo of a green banana next to a blue apple on a wooden table,43,30,7.5,"banana, apple, table"
+hallu_02,hallucinated_images/hallu_02.png,stable-diffusion-v1-5/stable-diffusion-v1-5,Exactly three red apples and two yellow bananas arranged in a straight line on a kitchen counter,44,30,7.5,"apple, banana"
+hallu_03,hallucinated_images/hallu_03.png,stable-diffusion-v1-5/stable-diffusion-v1-5,A small dog sitting on top of a tall tree branch while a cat stands under the tree,45,30,7.5,"dog, tree, cat"
+hallu_04,hallucinated_images/hallu_04.png,stable-diffusion-v1-5/stable-diffusion-v1-5,Two people holding a single giant umbrella while riding one bicycle on a sunny beach,46,30,7.5,"person, umbrella, bicycle"
+hallu_05,hallucinated_images/hallu_05.png,stable-diffusion-v1-5/stable-diffusion-v1-5,A stop sign with the word GO written on it next to a purple traffic light,47,30,7.5,"stop sign, traffic light"
+hallu_06,hallucinated_images/hallu_06.png,stable-diffusion-v1-5/stable-diffusion-v1-5,A teddy bear drinking coffee from a cup while sitting on a blue chair next to a laptop,48,30,7.5,"teddy bear, cup, chair, laptop"
+hallu_07,hallucinated_images/hallu_07.png,stable-diffusion-v1-5/stable-diffusion-v1-5,A tennis player holding two tennis rackets in one hand with five tennis balls floating in the air,49,30,7.5,"person, tennis racket, tennis ball"
+hallu_08,hallucinated_images/hallu_08.png,stable-diffusion-v1-5/stable-diffusion-v1-5,A red bus parked inside a small living room next to a sofa and a television,50,30,7.5,"bus, sofa, television"
+hallu_09,hallucinated_images/hallu_09.png,stable-diffusion-v1-5/stable-diffusion-v1-5,Four giraffes standing inside a snowy ski resort next to a person on skis,51,30,7.5,"giraffe, person, skis"
+hallu_10,hallucinated_images/hallu_10.png,stable-diffusion-v1-5/stable-diffusion-v1-5,A clock with only three numbers on its face hanging above a pizza with strawberries on a dining table,52,30,7.5,"clock, pizza, table"
